@@ -2,4 +2,4 @@ services:
   - type: web
     name: solar-viability
     runtime: static
-    staticPublishPath: .
+    staticPublishPath: ./my solar calculator
