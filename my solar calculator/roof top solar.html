@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome to VAMSS</title>
+  <style>
+    /* Global Styles */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+
+    body {
+      color: #333;
+      line-height: 1.6;
+      background-color:#f8f9fa;
+    }
+
+    /* Header & Navigation */
+    header {
+      background: #0000FF;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #f8f9fa;
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+      gap: 1.5rem;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #f8f9fa;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: #2563eb;
+    }
+/* Container for Main Tab and Sub Tabs */
+        .main-tab {
+             background: #0000FF;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+
+        }
+
+/* Main Tab Button Styling */
+        .tab {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+        }
+
+      
+.sub-tab-container {
+            display: none; 
+            position: absolute;
+            top: 100%;
+            left: below main tab;
+            background-color: #f9f9f9;
+            box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            min-width: 160px;
+        }
+
+        /* Sub-tab Item Styling */
+        .sub-tab-container a {
+            color: #333;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+            font-family: sans-serif;
+        }
+
+        .sub-tab-container a:hover {
+            background-color: #f1f1f1;
+        }
+
+ /* 2. SHOW THE SUB-TAB ON HOVER */
+        .main-tab:hover .sub-tab-container {
+            display: block;
+        }
+
+    /* Container sets the exact size of your photo space */
+        .photo-space {
+            position: relative;
+            width: 1250px;         /* Change to your desired width */
+            height: 500px;        /* Change to your desired height */
+            margin: 0.5rem auto;
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roof Top Solar Investment Break-Even Analysis</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            max-width: 400px;
+        }
+        .input-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: inline-block;
+            width: 200px;
+            font-weight: bold;
+        }
+        input {
+            padding: 5px;
+            width: 150px;
+        }
+        button {
+            padding: 8px 15px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 14px;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        #output {
+            margin-top: 20px;
+            padding: 10px;
+            font-weight: bold;
+            border-left: 4px solid #007bff;
+            background-color: #f8f9fa;
+        }
+    </style>
+</head>
+<body>
+<!-- Navigation -->
+  <header>
+    <nav>
+      <div class="logo">Viable With Smart Solutions</div>
+     
+<nav class ="navbar">
+ <ul class="nav-links">
+    
+    <!-- Home Tab with Dropdown Menu -->
+    <li class="dropdown">
+      <a href="analysis">Home </a>
+      
+    </li>
+  <!-- Other Regular Tabs -->
+  
+    <li class="main-tab">
+<a class="tab-btn" href="#">services▾</a>
+<ul class ="sub-tab-container">
+                     <li>
+                        <a href="roof top solar.html"  class="secret" title="solar roof top">solar roof top </a>
+                     </li>
+                    
+               </ul>   
+</li>
+
+     <li class="dropdown">
+  
+        <li><a href="#contact-section">Contact▾</a></li>
+   
+</li>
+
+  </ul>
+</nav></li>
+        
+              </ul>
+    </nav>
+  </header>
+
+    <h2>Roof Top Solar Investment Break-Even Analysis</h2>
+
+    <!-- Inputs for the variables -->
+    <div class="input-group">
+        <label for="inputP">The Capacity of Solar Plant Installation Plan(kw):</label>
+        <input type="number" id="inputP" value="1">
+    </div>
+    <div class="input-group">
+        <label for="inputR">The Estimated cost per (kw)</label>
+        <input type="number" id="inputR" value="80000">
+    </div>
+    <div class="input-group">
+        <label for="inputMu">The Monthly Power Bill:</label>
+        <input type="number" id="inputMu" value="1000">
+    </div>
+    <div class="input-group">
+        <label for="inputSigma">The Cost Per Unit(Rs.):</label>
+        <input type="number" id="inputSigma" value="8">
+    </div>
+
+    <button onclick="calculateBreakEven()">Calculate</button>
+
+    <!-- System output will print here -->
+    <div id="output">Click calculate to see results.</div>
+
+    <script>
+        function calculateBreakEven() {
+            // Get values from the HTML inputs
+            let P = parseFloat(document.getElementById('inputP').value);
+            let R = parseFloat(document.getElementById('inputR').value);
+            let mu = parseFloat(document.getElementById('inputMu').value);
+            let sigma = parseFloat(document.getElementById('inputSigma').value);
+
+            // Variable definitions from your logic
+            let X = mu;
+            let y = sigma;
+            let z = X / y; // Currently unused in formula, but calculated
+let hasBrokenEven = false;
+         let resultText = "The project is not beneficial";
+
+          
+            // Loop from year 1 to 25
+            for (let i = 1; i <= 4*P*9125; i++) {
+                // Financial formula
+                let W = P * R + 0.04 * P * R  + X  - y * i;
+                if (W == 0) {
+                    resultText = "The break even occurs at " + i + " th unit generation";
+                    hasBrokenEven = true;
+                    break; 
+                }
+            }
+            // Print the system output directly to the website screen
+            document.getElementById('output').innerText = resultText;
+        }
+    </script>
+<h6> The above calculation is based on some assumptions only, so, the calculation differs with the actual one.For the detailed report you may contact us. </h6>   
+</body>
+</html>
+
+
+<main>
+</section>
+<section id="contact-section" class="content-block">
+ <div id="contact-section">
+  <li><h5>Contact Us</h5></li>
+    <h5>vamssm9@gmail.com</h5>
+</div>
+   </section>
+
+<main>
