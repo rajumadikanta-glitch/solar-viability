@@ -1,5 +1,5 @@
 services:
   - type: web
-    name: vamss-solar-calculator
+    name: solar-viability
     runtime: static
     staticPublishPath: .
