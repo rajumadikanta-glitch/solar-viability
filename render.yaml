@@ -1,0 +1,8 @@
+previews:
+  generation: automatic
+
+services:
+  - type: web
+    name: solar-viability
+    runtime: static
+    staticPublishPath: .
